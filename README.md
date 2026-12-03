@@ -5,7 +5,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** na PUC Minas e desen
 - 🔭 **Atualmente trabalhando em:** Agiliza, plataforma de agendamento de serviços feita em equipe na PUC Minas
 - 🌱 **Aprendendo atualmente:** APIs com NestJS, testes com Vitest e arquitetura de software
 - 💼 **Busco:** estágio ou vaga de desenvolvedor júnior
-- 🏆 **Destaque:** MediTime, app para pessoas idosas, escolhido Projeto Destaque do Eixo 3 (PUC Minas, 2026/1)
+- 🏆 **Destaque:** [MediTime](https://github.com/RaphaelYankous/projeto-meditime), app para pessoas idosas, escolhido Projeto Destaque do Eixo 3 (PUC Minas, 2026/1)
 - ⚡ **Curiosidade:** Tenho cerca de 10 anos de gestão no setor automotivo, o que me ajuda a entender a regra de negócio antes de codar.
 
 ---
@@ -14,9 +14,9 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** na PUC Minas e desen
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
+| 🏆 [MediTime](https://github.com/RaphaelYankous/projeto-meditime) | App para pessoas idosas, família e cuidador; Projeto Destaque do Eixo 3 (PUC Minas, 2026/1) | React Native, Expo, Zod |
 | [Agiliza](https://github.com/RaphaelYankous/projeto-agiliza) | Plataforma de agendamento de serviços, feita por uma equipe de 7 pessoas | NestJS, TypeScript, MySQL, React |
 | [iBarber](https://github.com/RaphaelYankous/Projeto-C-iBarber) | Sistema de agendamento para barbearias | C#, ASP.NET MVC, Entity Framework |
-| [CRM Loja Automotiva](https://github.com/RaphaelYankous/CRM-LojaAutomotiva) | CRM de estudo inspirado na rotina de uma loja de veículos | TypeScript |
 | [Portfólio](https://www.yankousdevweb.com.br/) | Meu site com os projetos feitos para clientes | React, Vite, Tailwind CSS |
 
 ---
