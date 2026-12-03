@@ -16,7 +16,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** na PUC Minas e desen
 |---|---|---|
 | 🏆 [MediTime](https://github.com/RaphaelYankous/projeto-meditime) | App para pessoas idosas, família e cuidador; Projeto Destaque do Eixo 3 (PUC Minas, 2026/1) | React Native, Expo, Zod |
 | [Agiliza](https://github.com/RaphaelYankous/projeto-agiliza) | Plataforma de agendamento de serviços, feita por uma equipe de 7 pessoas | NestJS, TypeScript, MySQL, React |
-| [iBarber](https://github.com/RaphaelYankous/Projeto-C-iBarber) | Sistema de agendamento para barbearias | C#, ASP.NET MVC, Entity Framework |
+| [iBarber](https://github.com/RaphaelYankous/projeto-ibarber) | Sistema de agendamento para barbearias | C#, ASP.NET MVC, Entity Framework |
 | [Portfólio](https://www.yankousdevweb.com.br/) | Meu site com os projetos feitos para clientes | React, Vite, Tailwind CSS |
 
 ---
